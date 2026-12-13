@@ -1,2 +1,5 @@
 https://raw.githubusercontent.com/solproxy/sol-free-proxy-list/refs/heads/main/all.txt
-
+https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/http.txt
+https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/https.txt
+https://raw.githubusercontent.com/skfoa/tg-proxy-fetcher/refs/heads/main/data/proxies/socks5.txt
+https://raw.githubusercontent.com/yutian81/Keepalive/refs/heads/main/9r-proxy/socks5-otc.txt
